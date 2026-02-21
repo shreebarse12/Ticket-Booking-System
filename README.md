@@ -72,6 +72,43 @@ Confirmation
 <img width="2586" height="2069" alt="Flow chart" src="https://github.com/user-attachments/assets/d644dd56-9211-43ae-a2f9-3d89c83cbf8e" />
 
 
+## 🧵 Asynchronous Processing (Real-Time Email Sending):
+
+#### This system uses a fully asynchronous workflow to send booking confirmations without slowing down the main API.
+
+### 🔥 Celery Worker (Core of async tasks) :
+
+-Sends booking emails in real time
+
+-Runs in a separate process
+
+-Ensures the user receives email instantly even under load
+
+-Offloads heavy tasks from FastAPI
+
+### 🧠 Redis as Message Broker:
+
+-Celery uses Redis to queue email tasks
+
+-FastAPI pushes "send email" jobs into Redis
+
+-The Celery worker listens and executes them immediately
+
+### ✉️ SMTP (Gmail) — Real Email Delivery:
+
+-Integrated with Gmail SMTP / App Password
+
+-Sends real, production-ready booking emails
+
+-Includes:
+
+   -User booking confirmation
+
+   -Admin notification
+
+   -Event details + seat number
+
+
 ## 🖥 Local Development Setup:
 
 ### 🐍 Backend Setup :
