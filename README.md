@@ -17,7 +17,7 @@
 ### 4] My Event page:
 <img width="1920" height="1080" alt="Screenshot (118)" src="https://github.com/user-attachments/assets/aeaeb11e-7ce1-4341-9140-d9cc1eecb3f3" />
 
-### Booking Confirmation Email In real time :
+###  real time Booking Confirmation Email :
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/61e38633-85cc-4eea-9a91-f40f2c5608a8" />
 
 
